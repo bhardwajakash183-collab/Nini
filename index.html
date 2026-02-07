@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Nini 🌹</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.card {
+  background: rgba(255,255,255,0.9);
+  border-radius: 20px;
+  padding: 25px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  z-index: 2;
+}
+
+h2 {
+  color: #e91e63;
+}
+
+button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 25px;
+  background: #e91e63;
+  color: white;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Happy Rose Day Nini 🌹</h2>
+  <p>
+    You are my baby booby 💕<br>
+    You are my favourite baby booby 😌<br><br>
+    Ab bahut ho gaya,<br>
+    ab so jaate hain 😴
+  </p>
+  <button onclick="hug()">🤍 Hug Me</button>
+</div>
+
+<script>
+function hug() {
+  alert("🤗 Tight hug for you Nini!");
+}
+
+setInterval(() => {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "❤️";
+  h.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 6000);
+}, 300);
+</script>
+
+</body>
+</html>
